@@ -1,0 +1,10 @@
+1001;Jugo de Naranja;jugo;6.0;2;3
+1002;Jugo de Piña;jugo;6.5;6;5
+1003;Jugo Surtido;jugo;8.5;20;5
+2003;Batido de Lúcuma;batido;9.0;10;4
+3001;Jugo de fresas;jugo;6.5;5;2
+3002;Sándwich Mixto;sándwich;8.5;10;3
+1009;Jugo de Platano;jugo;6.5;10;1
+5000;Jugo de fresas;jugo;6.5;5;2
+6000;Pan con chancho;sándwich;9.5;3;1
+5050;Jugo de papaya;jugo;10.5;10;2
